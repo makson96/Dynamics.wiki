@@ -8,3 +8,5 @@ Contributors:
 Latest Ubuntu builds can be downloaded from PPA repository:
 
 [https://launchpad.net/~tomaszm/+archive/dynamics](https://launchpad.net/~tomaszm/+archive/dynamics)
+
+More information about current development status could be found [here](https://github.com/tomaszmakarewicz/Dynamics/wiki/Milestones).
