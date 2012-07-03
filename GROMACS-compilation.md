@@ -10,4 +10,4 @@ _./configure --prefix=/usr/local_
 
 _sudo make install_
 
-All important files are in /usr/local/bin , /usr/local/lib , /usr/local/share/gromacs .
+All important files are in /usr/local/bin , /usr/local/lib , /usr/local/share/gromacs/top .
