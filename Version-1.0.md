@@ -4,6 +4,6 @@ _git clone -b 1.0 git://github.com/tomaszmakarewicz/Dynamics.git_
 
 The archive with latest point release could be downloaded from here:
 
-[Dynamics-1.0.2.tar.bz2](https://github.com/downloads/tomaszmakarewicz/Dynamics/Dynamics-1.0.2.tar.bz2)
+[Dynamics-1.0.3.tar.bz2](https://github.com/downloads/tomaszmakarewicz/Dynamics/Dynamics-1.0.3.tar.bz2)
 
 If you were using previous unstable releases please delete ~/.dynamics folder. Otherwise there might be incompatibility issues.
