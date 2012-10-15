@@ -2,4 +2,4 @@ Version 1.2 is current develop release which lives in master branch. It will inc
 
 To download latest snapshot of this version use command:
 
-git clone git://github.com/tomaszmakarewicz/Dynamics.git
+_git clone git://github.com/tomaszmakarewicz/Dynamics.git_
