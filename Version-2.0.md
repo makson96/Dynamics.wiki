@@ -1,0 +1,1 @@
+This is the draft of the future cutting edge version of Dynamics. It will include many ground breaking enhancement like displaying molecular simulation results as a vector static graphic and porting to Python 3. At the moment there are no reliable snapshots of this version.
