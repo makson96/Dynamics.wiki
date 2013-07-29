@@ -10,3 +10,5 @@ Contributors:
 Latest Ubuntu builds can be downloaded from PPA repository:
 
 [https://launchpad.net/~tomaszm/+archive/dynamics](https://launchpad.net/~tomaszm/+archive/dynamics)
+
+You can also find more information of [PyMOL Wiki.](http://pymolwiki.org/index.php/GROMACS_Plugin)
