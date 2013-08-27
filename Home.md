@@ -5,7 +5,7 @@ Welcome to the Dynamics wiki!
 This software (including its Debian packaging) is available to you under the terms of the GPL-3, see "/usr/share/common-licenses/GPL-3". Software is created and maintained by Laboratory of Biomolecular Systems Simulation at University of Gdansk.
 
 Contributors:
-- Tomasz Makarewicz (tomaszm@biotech.ug.edu.pl)
+- Tomasz Makarewicz (btchtm [at] ug [dot] gda [dot] pl)
 
 Latest Ubuntu builds can be downloaded from PPA repository:
 
