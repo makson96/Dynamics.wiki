@@ -7,8 +7,12 @@ This software (including its Debian packaging) is available to you under the ter
 Contributors:
 - Tomasz Makarewicz (btchtm [at] ug [dot] edu [dot] pl)
 
-Latest Ubuntu builds can be downloaded from PPA repository:
+Latest stable Ubuntu builds can be downloaded from PPA repository:
 
 [https://launchpad.net/~tomaszm/+archive/dynamics](https://launchpad.net/~tomaszm/+archive/dynamics)
+
+Latest stable Gentoo files can be downloaded using portage:
+
+[http://packages.gentoo.org/package/sci-chemistry/pymol-plugins-dynamics?arches=all](http://packages.gentoo.org/package/sci-chemistry/pymol-plugins-dynamics?arches=all)
 
 You can also find more information of [PyMOL Wiki.](http://pymolwiki.org/index.php/GROMACS_Plugin)
