@@ -11,7 +11,7 @@ Latest stable Ubuntu builds can be downloaded from PPA repository:
 
 [https://launchpad.net/~tomaszm/+archive/dynamics](https://launchpad.net/~tomaszm/+archive/dynamics)
 
-Latest stable Gentoo files can be downloaded using portage:
+Latest stable Gentoo files can be downloaded using Portage:
 
 [http://packages.gentoo.org/package/sci-chemistry/pymol-plugins-dynamics?arches=all](http://packages.gentoo.org/package/sci-chemistry/pymol-plugins-dynamics?arches=all)
 
