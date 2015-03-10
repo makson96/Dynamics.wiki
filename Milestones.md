@@ -2,5 +2,6 @@ Dynamics PyMOL Plugin is getting new version number, when it solve all issues fo
 
 * [Version 1.0](https://github.com/tomaszmakarewicz/Dynamics/wiki/Version-1.0)
 * [Version 1.1](https://github.com/tomaszmakarewicz/Dynamics/wiki/Version-1.1)
-* [Version 1.2 (latest stable)](https://github.com/tomaszmakarewicz/Dynamics/wiki/Version-1.2)
-* [Version 2.0 (latest develop)](https://github.com/tomaszmakarewicz/Dynamics/wiki/Version-2.0)
+* [Version 1.2](https://github.com/tomaszmakarewicz/Dynamics/wiki/Version-1.2)
+* [Version 2.0 (latest stable)](https://github.com/tomaszmakarewicz/Dynamics/wiki/Version-2.0)
+* [Version 2.1 (latest develop)](https://github.com/tomaszmakarewicz/Dynamics/wiki/Version-2.1)
