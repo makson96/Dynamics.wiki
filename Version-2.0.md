@@ -1,7 +1,16 @@
-Version 2.0 is current develop release which lives in master branch. It will include all cutting edge features, but might be consider as a very unstable. List of new features:
+Version 2.0 is current stable release. Now it will only gets patches which solves problems and bugs. List of new features:
 
-* ProDy integration for PCA
+* Integration with ProDy (Vectors calculation)
+* Implicit solvent simulation
+* Compatibility with GROMACS 5
+* Ability to view logs
+* Ported from Tix to ttk
+* Added interpretation window
+
+The archive with latest point release could be downloaded from here:
+
+[Dynamics-2.0.0.tar.gz](https://github.com/tomaszmakarewicz/Dynamics/archive/v2.0.0.tar.gz)
 
 To download latest snapshot of this version use command:
 
-_git clone git://github.com/tomaszmakarewicz/Dynamics.git_
+_git clone -b 2.0 git://github.com/tomaszmakarewicz/Dynamics.git_
