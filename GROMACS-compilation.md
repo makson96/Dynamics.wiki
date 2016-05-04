@@ -3,7 +3,6 @@ To compile custom GROMACS with PLUMED and ProDy under Ubuntu do as follow:
 Add dynamics repository and install PyMOL, PLUMED and ProDy:
 
 _sudo add-apt-repository ppa:tomaszm/dynamics_
-
 _sudo apt-get install pymol plumed python-prody_
 
 Install basic building tools:
