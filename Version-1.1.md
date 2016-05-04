@@ -10,7 +10,7 @@ Version 1.1 is legacy release. There will be no more bug-fixes for this branch. 
 
 The archive with latest point release could be downloaded from here:
 
-[Dynamics-1.1.0.tar.bz2](https://github.com/downloads/tomaszmakarewicz/Dynamics/Dynamics-1.0.3.tar.bz2)
+[Dynamics-1.1.0.tar.bz2](https://github.com/downloads/tomaszmakarewicz/Dynamics/Dynamics-1.1.0.tar.bz2)
 
 To download latest snapshot of this version use command:
 
