@@ -34,7 +34,7 @@ _mkdir build_dir_
 
 _cd build_dir_
 
-_cmake -DCMAKE_INSTALL_PREFIX=../install -DGMX_OPENMP=ON ..
+_cmake -DCMAKE_INSTALL_PREFIX=../install -DGMX_OPENMP=ON .._
 
 _make install_
 
