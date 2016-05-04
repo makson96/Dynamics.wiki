@@ -41,9 +41,9 @@ _make install_
 
 Set environment variables:
 
-_export LD_LIBRARY_PATH=/home/<user>/Dokumenty/gromacs-5.?.?/install/lib_
+_export LD_LIBRARY_PATH=/home/user-name/Dokumenty/gromacs-5.?.?/install/lib_
 
-_export PATH=/home/<user>/Dokumenty/gromacs-5.?.?/install/bin:$PATH_
+_export PATH=/home/user-name/Dokumenty/gromacs-5.?.?/install/bin:$PATH_
 
 
 and start PyMOL:
