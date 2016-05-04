@@ -25,7 +25,7 @@ Apply PLUMED patches:
 
 _cd gromacs_
 
-_plumed patch -p_
+_plumed patch -p --shared_
 
 
 Follow patch instruction and after it, configure and compile GROMACS:
