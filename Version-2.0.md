@@ -9,7 +9,7 @@ Version 2.0 is current stable release. Now it will only gets patches which solve
 
 The archive with latest point release could be downloaded from here:
 
-[Dynamics-2.0.5.tar.gz](https://github.com/tomaszmakarewicz/Dynamics/archive/v2.0.5.tar.gz)
+[Dynamics-2.0.6.tar.gz](https://github.com/tomaszmakarewicz/Dynamics/archive/v2.0.6.tar.gz)
 
 To download latest snapshot of this version use command:
 
