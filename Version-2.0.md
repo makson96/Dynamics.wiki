@@ -1,4 +1,4 @@
-Version 2.0 is current stable release. Now it will only gets patches which solves problems and bugs. List of new features:
+Version 2.0 is legacy release. There will be no more bug-fixes for this branch. Every user is strongly advised to move to latest stable version. I might consider including third party patches if they are not very invasive. List of new features:
 
 * Integration with ProDy (Vectors calculation)
 * Implicit solvent simulation
