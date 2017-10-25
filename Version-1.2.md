@@ -7,8 +7,8 @@ Version 1.2 is legacy release. There will be no more bug-fixes for this branch. 
 
 The archive with latest point release could be downloaded from here:
 
-[Dynamics-1.2.1.tar.gz](https://github.com/tomaszmakarewicz/Dynamics/archive/v1.2.1.tar.gz)
+[Dynamics-1.2.1.tar.gz](https://github.com/makson96/Dynamics/archive/v1.2.1.tar.gz)
 
 To download latest snapshot of this version use command:
 
-_git clone -b 1.2 git://github.com/tomaszmakarewicz/Dynamics.git_
+_git clone -b 1.2 git://github.com/makson96/Dynamics.git_
