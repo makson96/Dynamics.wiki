@@ -2,8 +2,8 @@ Version 1.0 is legacy release. It is also initial release, which allows full mol
 
 The archive with latest point release could be downloaded from here:
 
-[Dynamics-1.0.3.tar.bz2](https://github.com/downloads/tomaszmakarewicz/Dynamics/Dynamics-1.0.3.tar.bz2)
+[Dynamics-1.0.3.tar.bz2](https://github.com/downloads/makson96/Dynamics/Dynamics-1.0.3.tar.bz2)
 
 To download latest snapshot of this version use command:
 
-_git clone -b 1.0 git://github.com/tomaszmakarewicz/Dynamics.git_
+_git clone -b 1.0 git://github.com/makson96/Dynamics.git_
